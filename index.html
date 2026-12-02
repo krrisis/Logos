@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logos and private finance</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="slides.js"></script>
+</head>
+<body>
+<div id="prifi-review">
+<nav aria-label="Slides">
+<button data-page="0" aria-pressed="true">01 · Logos stack</button>
+<button data-page="1" aria-pressed="false">02 · Private finance</button>
+</nav>
+<section>
+<h2>Logos builds privacy into the whole stack</h2>
+<aside>
+<span aria-hidden="true">&#9635;</span>
+<div>
+<b>The glass vault</b>
+<p>Imagine a vault with a perfect lock and glass walls. Nobody can spend your money without authorisation. Yet anyone can see your holdings, your visitors and when money moves. A rival who learns your bid before you settle already has an advantage.</p>
+</div>
+</aside>
+<details>
+<summary>How does this compare with Ethereum?</summary>
+<p>Anyone can inspect an ordinary transfer on Ethereum’s public base layer. Ethereum also supports privacy apps and zero-knowledge proofs. Logos asks what an observer could learn before a transaction reaches the ledger, and brings communication, routing, storage and execution into the same stack. <a href="https://ethereum.org/privacy/" target="_blank" rel="noopener noreferrer">Ethereum on privacy</a>
+</p>
+</details>
+<h3>Explore the eight building blocks</h3>
+<div class="spread">
+<div class="map">
+<div>
+<button data-group="block" data-index="0" aria-pressed="true">Basecamp</button>
+</div>
+<div class="middle">
+<div>
+<button data-group="block" data-index="1" aria-pressed="false">LEZ</button>
+<button data-group="block" data-index="2" aria-pressed="false">Blockchain</button>
+</div>
+<button data-group="block" data-index="3" aria-pressed="false">Messaging</button>
+<button data-group="block" data-index="4" aria-pressed="false">Storage</button>
+</div>
+<div>
+<button data-group="block" data-index="5" aria-pressed="false">Peer discovery</button>
+<button data-group="block" data-index="6" aria-pressed="false">Mixnet</button>
+</div>
+<div>
+<button data-group="block" data-index="7" aria-pressed="false">Core</button>
+</div>
+</div>
+<div class="read" id="detail-block" aria-live="polite">
+<strong>Open an app locally</strong>
+<p>Basecamp is the launcher on your device. Open a chat, a file-sharing app or a wallet here. Basecamp starts the runtime and loads the modules those apps use.</p>
+</div>
+</div>
+<details>
+<summary>Why run a node?</summary>
+<p>Choose which infrastructure to operate on hardware you control. On testnet you can run one service or all three. For private LEZ accounts, local operation also gives the holder custody of the underlying account data.</p>
+<div class="choices">
+<button data-group="node" data-index="0" aria-pressed="true">Blockchain</button>
+<button data-group="node" data-index="1" aria-pressed="false">Delivery</button>
+<button data-group="node" data-index="2" aria-pressed="false">Storage</button>
+</div>
+<div class="read" id="detail-node" aria-live="polite">
+<strong>Check the chain</strong>
+<p>Your machine follows and checks the blockchain locally. You can inspect its view of the ledger without relying solely on a hosted service.</p>
+</div> <a href="https://docs.logos.co/run-a-node" target="_blank" rel="noopener noreferrer">Node guide</a>
+</details>
+<footer>
+<a href="https://docs.logos.co/" target="_blank" rel="noopener noreferrer">Stack documentation</a> · <a href="https://docs.logos.co/lez" target="_blank" rel="noopener noreferrer">LEZ</a> · <a href="https://logos.co/get-started" target="_blank" rel="noopener noreferrer">Get started</a> · <a href="https://logos.co/media/article/pri-fi-securing-transaction-supply-chain" target="_blank" rel="noopener noreferrer">Glass-vault analogy</a>
+</footer>
+<button data-page="1">Next · Follow a financial deal →</button>
+</section>
+<section hidden>
+<h2>PriFi follows the whole deal</h2>
+<aside>
+<span aria-hidden="true">&#9993;</span>
+<div>
+<b>The sealed bid</b>
+<p>A buyer asks three dealers for a price. If one dealer sees the others’ bids before the deadline, the buyer can lose bargaining power even when the final payment executes perfectly. Where else could information leak?</p>
+</div>
+</aside>
+<h3>Seven stages of a transaction</h3>
+<div class="choices">
+<button data-group="stage" data-index="0" aria-pressed="true">1 · Discovery</button>
+<button data-group="stage" data-index="1" aria-pressed="false">2 · Diligence</button>
+<button data-group="stage" data-index="2" aria-pressed="false">3 · Negotiation</button>
+<button data-group="stage" data-index="3" aria-pressed="false">4 · Contracting</button>
+<button data-group="stage" data-index="4" aria-pressed="false">5 · Ordering</button>
+<button data-group="stage" data-index="5" aria-pressed="false">6 · Settlement</button>
+<button data-group="stage" data-index="6" aria-pressed="false">7 · Enforcement & recourse</button>
+</div>
+<div class="read" id="detail-stage" aria-live="polite">
+<strong>Who knows you are looking?</strong>
+<p>Finding a dealer can reveal trading intent. Even the pattern of whom a buyer contacts can tell a rival something valuable.</p>
+</div>
+<small>These stages describe the PriFi research framework. Select a stage to explore the risk.</small>
+<details>
+<summary>Who needs to know? · Explore a collateral check</summary>
+<div class="choices">
+<button data-group="role" data-index="0" aria-pressed="true">Counterparty</button>
+<button data-group="role" data-index="1" aria-pressed="false">Verifier</button>
+<button data-group="role" data-index="2" aria-pressed="false">Observer</button>
+</div>
+<div class="read" id="detail-role" aria-live="polite">
+<strong>Can the borrower meet the requirement?</strong>
+<p>The lender needs assurance that the collateral is sufficient. The borrower’s full transaction history may disclose far more than that decision requires.</p>
+</div>
+</details>
+<details>
+<summary>What if the deposit happened on Ethereum?</summary>
+<div class="route">Ethereum event → Verifiable evidence → LEZ program</div>
+<p>
+<b>Proposed capability.</b> Logos has requested a way for a LEZ program to verify a fact recorded on Ethereum, such as whether a specified deposit occurred. The Ethereum event stays public. Linking it to a private action can itself reveal a relationship.</p>
+<a href="https://logos.co/rfp/ethereum-state-attestation" target="_blank" rel="noopener noreferrer">Ethereum state-attestation proposal</a>
+</details>
+<details>
+<summary>What can learners try today?</summary>
+<p>The getting-started guide includes atomic-swap and multisignature sample programs. Testnet v0.4 added atomic deposits from the Logos base layer into the LEZ. The Ethereum attestation proposal addresses a separate, cross-network capability.</p>
+<a href="https://logos.co/get-started" target="_blank" rel="noopener noreferrer">Explore sample apps</a> · <a href="https://logos.co/roadmap" target="_blank" rel="noopener noreferrer">Testnet roadmap</a>
+</details>
+<footer>
+<a href="https://logos.co/prifi" target="_blank" rel="noopener noreferrer">PriFi overview</a> · <a href="https://logos.co/media/article/pri-fi-securing-transaction-supply-chain" target="_blank" rel="noopener noreferrer">Transaction supply chain</a> · <a href="https://docs.logos.co/lez" target="_blank" rel="noopener noreferrer">Private execution</a>
+</footer>
+</section>
+</div>
+</body>
+</html>

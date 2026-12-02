@@ -1,0 +1,29 @@
+html { color-scheme: light dark; }
+body { max-width: 960px; margin: auto; padding: clamp(8px, 3vw, 32px); background: light-dark(#f4f6f2,#18201c); }
+* { box-sizing: border-box; }
+
+#prifi-review{color-scheme:light dark;--paper:light-dark(#fcfcf8,#202725);--ink:light-dark(#1d3530,#eaf5ee);--line:light-dark(#a6b7af,#60756a);--wash:light-dark(#eaf2ec,#2e4036);font:15px/1.48 Inter,Arial,sans-serif;color:var(--ink)}
+#prifi-review [hidden]{display:none}
+
+#prifi-review section{padding:clamp(14px,3%,28px);background:var(--paper);border:1px solid var(--line);border-radius:8px}
+#prifi-review h2{font-size:clamp(23px,3.8vw,33px);letter-spacing:-.035em;margin:0 0 15px;line-height:1.12}
+#prifi-review h3{margin:18px 0 8px}
+#prifi-review nav,#prifi-review .choices,#prifi-review .map>div{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+#prifi-review button{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:8px 12px;border-radius:5px;cursor:pointer}
+#prifi-review button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+#prifi-review aside{display:flex;align-items:flex-start;gap:13px;border-left:3px solid var(--ink);padding:12px 15px;background:var(--wash)}
+#prifi-review aside svg{width:24px;min-width:24px}
+#prifi-review p{margin:4px 0 8px}
+#prifi-review .spread{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:center}
+#prifi-review .map button{flex:1;padding-inline:6px}
+#prifi-review .middle>div{flex:1;display:grid;gap:4px}
+#prifi-review .read{padding:14px;background:var(--wash);border-radius:5px;margin:8px 0}
+#prifi-review details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+#prifi-review summary{font-weight:600;cursor:pointer}
+#prifi-review footer,#prifi-review small{display:block;font-size:13px;margin:12px 0}
+#prifi-review a{color:inherit;text-underline-offset:3px}
+#prifi-review .route{padding:12px 0;font-weight:600}
+@media(max-width:580px){#prifi-review .spread{grid-template-columns:1fr;gap:0}
+#prifi-review button{min-height:44px}
+}
+
