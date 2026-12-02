@@ -109,11 +109,20 @@
 <p>The lender needs assurance that the collateral is sufficient. The borrower’s full transaction history may disclose far more than that decision requires.</p>
 </div>
 </details>
+<h3>How could Logos verify a deposit on Ethereum, and what would linking that deposit to a private transaction reveal?</h3>
 <details>
-<summary>What if the deposit happened on Ethereum?</summary>
-<div class="route">Ethereum event → Verifiable evidence → LEZ program</div>
+<summary>Explore the proposed Ethereum connection</summary>
+<div class="route">
+  Deposit on Ethereum → Proof of deposit → Logos program checks the proof
+</div>
 <p>
-<b>Proposed capability.</b> Logos has requested a way for a LEZ program to verify a fact recorded on Ethereum, such as whether a specified deposit occurred. The Ethereum event stays public. Linking it to a private action can itself reveal a relationship.</p>
+  <strong>Proposed capability.</strong> Logos has requested a way for a program
+  in the Logos Execution Zone (LEZ) to check whether a specific deposit occurred
+  on Ethereum. The deposit is already public. The privacy question is what
+  becomes visible on the Logos side. If the program publicly identifies which
+  deposit triggered an action, an observer could connect that action to the
+  Ethereum address that made the deposit.
+</p>
 <a href="https://logos.co/rfp/ethereum-state-attestation" target="_blank" rel="noopener noreferrer">Ethereum state-attestation proposal</a>
 </details>
 <details>
